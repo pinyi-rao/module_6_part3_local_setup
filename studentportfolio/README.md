@@ -1,5 +1,5 @@
-# Studentportfoliotemplate
+# Studentportfolio from Pinyi Rao
 
-# This is a template for student portfolio website.
+# This is a student portfolio website for Pinyi Rao
 
-# All students must make modifications and use their images on the portfolio website to show that the you can do rapid development and rapid deployment for the purpose of the dev ops course we intend to use this for.
+I have make modifications and use my image based on the template provided by `Developing in DevOps Environment` course.
