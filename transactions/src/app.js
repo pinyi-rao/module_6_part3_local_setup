@@ -9,7 +9,7 @@ const dbName = process.env.DB_NAME || 'transactions_db';
 app.use(express.json());
 
 // Health
-app.get('/health', async (req, res) => {
+app.get('/api/transactions/health', async (req, res) => {
   try {
     const client = new MongoClient(mongoUri);
     await client.connect();
